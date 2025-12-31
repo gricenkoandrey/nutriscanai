@@ -1,0 +1,7 @@
+{
+  "name": "NutriScan AI",
+  "description": "AI сканер еды, анализ физической формы и трекер веса в одном приложении.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
